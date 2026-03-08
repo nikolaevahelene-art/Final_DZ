@@ -6,8 +6,8 @@ import matplotlib.pyplot as plt
 import json
 from datetime import datetime
 
-VIRUSTOTAL_API_KEY = os.getenv("VIRUSTOTAL_API_KEY", "c93e75594701dcd1d7a0d365d4032bb1bdfd1476d55ac55f8507a509f9d7cde3")
-VULNERS_API_KEY = os.getenv("VULNERS_API_KEY", "SACXUSLDV4QTZHEZ9OVXA0BSCDJ5H18DBEQHKO2ZFP7SVQ540B7C568LVA3FXH3O")
+VIRUSTOTAL_API_KEY = os.getenv("VIRUSTOTAL_API_KEY", "")
+VULNERS_API_KEY = os.getenv("VULNERS_API_KEY", "")
 
 SURICATA_LOG_FILE = "suricata_logs.csv"
 
@@ -320,3 +320,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
